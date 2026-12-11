@@ -1,0 +1,30 @@
+name = "motevolta-api"
+main = "src/worker.js"
+compatibility_date = "2026-12-11"
+workers_dev = true
+
+[vars]
+AI_DAILY_LIMIT = "8"
+AI_IMAGE_DAILY_LIMIT = "24"
+
+[ai]
+binding = "AI"
+
+[observability]
+enabled = true
+head_sampling_rate = 1
+
+[observability.logs]
+enabled = true
+head_sampling_rate = 1
+invocation_logs = true
+persist = true
+
+[[d1_databases]]
+binding = "DB"
+database_name = "motevolta-prod"
+database_id = "cab82c8c-023b-49d6-a067-5068de3caf36"
+
+[[r2_buckets]]
+binding = "ASSETS"
+bucket_name = "motevolta-creative-images"
