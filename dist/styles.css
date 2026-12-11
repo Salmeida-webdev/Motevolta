@@ -3,7 +3,7 @@
   --ink: #19171a;
   --paper: #f7f7f5;
   --white: #ffffff;
-  --pink: #e31979;
+  --pink: #df1675;
   --pink-dark: #bd1164;
   --lemon: #f4eb3b;
   --muted: #706a72;
@@ -1286,7 +1286,7 @@ body:has(.login-page) #app {
   --landing-paper: #f7f5f1;
   --landing-ink: #201c20;
   --landing-muted: #706a72;
-  --landing-pink: #e31979;
+  --landing-pink: #df1675;
   --landing-lemon: #f4eb3b;
   min-height: 100vh;
   overflow: clip;
